@@ -1,0 +1,126 @@
+body{
+    background-image:url("bg.jpg") ;
+    background-size: cover;
+    color: aqua;
+}
+h1{
+     font-family: "BBH Sans Bogle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 3;
+  letter-spacing: 2px;
+  color: rgb(210, 102, 113);
+}
+h3{
+    font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 1px;
+  background-color: darkslategray;
+  padding: 15px;
+  line-height: 3;
+  box-shadow: 5px 5px 5px white;
+}
+.para{
+    font-family: "Playwrite US Modern", cursive;
+  font-optical-sizing: auto;
+  font-weight: 250;
+  font-style: normal;
+}
+img{
+    border:9px solid maroon;
+    padding: 5px;
+    border-radius: 10px;
+}
+h4,.facility{
+    color: rgb(80, 9, 48);
+    font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+
+} 
+/*#facilities{
+    border: 8px solid rgb(70, 67, 67);
+    padding: 45px;
+    border-radius: 15px;
+    width: 300px;
+
+}*/
+#tutor{
+  font-family: "BBH Sans Hegarty", sans-serif;
+  font-weight: 350;
+  font-style: normal;
+  color: rgb(232, 66, 66);
+  letter-spacing: 2px;
+  
+
+}
+mark{
+  background-color: chocolate;
+  padding: 10px;
+  border-radius: 10px;
+
+}
+#more {
+  background-color: burlywood;
+  width: 200px;
+  height: 75px;
+  text-decoration :none;
+ border-radius: 20px;
+
+ padding: 15px;
+ 
+}
+#footer{
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: gold;
+  color: lightgray;
+  text-align: center;
+  text-shadow: 10px 10px 10px grey;
+  padding: 5px;
+  z-index: 10;
+
+}
+.navbar{
+  background-color: aquamarine;
+
+}
+.nav-item{
+  border: 3px solid darkred ;
+  padding: 1px;
+  box-shadow: 8px 8px 8px darkgrey;
+  margin: 03px;
+  border-radius: 22px;
+  
+}
+.navbar{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  text-shadow: 10px 10px 10px grey;
+  z-index: 10;
+
+}
+.nav-link:hover{
+  color: cornsilk !important;
+  background-color: transparent !important;
+}
+#mission{
+  margin: 20px;
+  padding: auto;
+}
+.container{
+  width:140%;
+  margin: 0 auto;
+  padding:10px;
+ 
+  align-items:center;
+  justify-content: space-between;
+}
